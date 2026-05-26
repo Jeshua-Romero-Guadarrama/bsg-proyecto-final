@@ -1,0 +1,46 @@
+# Entorno virtual Python y caches
+.venv/
+venv/
+env/
+ENV/
+__pycache__/
+*.py[cod]
+*$py.class
+.python-version
+
+# Datos descargados localmente, los regenera ingesta_batch.py al correrse
+data/
+*.csv
+
+# Archivos temporales y de respaldo de Microsoft Word
+~$*
+*.tmp
+*.WRL*
+
+# IDE y editores
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+
+# Logs y temporales de Beam o Dataflow
+.logs/
+*.log
+beam-temp-*
+beam-requirements-cache/
+temp_*/
+
+# Credenciales y secretos
+*.key
+*.pem
+service_account*.json
+application_default_credentials.json
+client_secret*.json
+.boto
+.env
+.env.local
+secrets/

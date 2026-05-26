@@ -1,0 +1,9 @@
+google-cloud-storage>=2.18.2
+google-cloud-bigquery>=3.27.0
+google-cloud-pubsub>=2.27.1
+google-cloud-aiplatform>=1.71.1
+google-cloud-dataflow-client>=0.8.0
+apache-beam[gcp]>=2.63.0
+pandas>=2.2.3
+requests>=2.32.3
+python-dateutil>=2.9.0
